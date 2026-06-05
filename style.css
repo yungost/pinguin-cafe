@@ -160,6 +160,9 @@ a{
 }
 .mobile_list.active{
 	display: block;
+	@media (width > 26.563em){
+		display: none;
+	}
 }
 .mobile_list_element{
 	margin: 1em 0em 0em 0em;
@@ -261,6 +264,9 @@ a{
 	margin-right: clamp(0.125em, calc(-0.450em + 2.875vw), 3.000em);
 	@media (width < 48em){
 		width: clamp(12.000em, calc(7.179em + 24.107vw), 18.750em);
+	}
+	@media screen and (orientation: landscape){
+		display: none;
 	}
 }
 .hero_img{

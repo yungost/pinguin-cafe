@@ -31,7 +31,8 @@ a{
 }
 .span_logo{
 	@media (width <= 48em){
-		margin-left: 2em;	
+		margin-left: 2em;
+		margin-top: 0.2em;
 	}
 }
 .logo{ 
@@ -44,6 +45,10 @@ a{
 	font-size: clamp(1.250em, calc(1.000em + 1.25vw), 2.500em);
 	@media (width <= 48em){
 		display:none;
+	}
+	@media (width < 26.563em){
+		display: block;
+		margin: 0.6em;
 	}
 }
 .nav{
@@ -93,8 +98,8 @@ a{
 	display: none;
 	border: 0em;
 	padding: 0em;
-	width: 15px;
-	height: 22px;
+	width: 18.87px;
+	height: 25.59px;
 	position: relative;
 	transition: all 0.5s ease;
 	@media (width < 26.563em){
@@ -136,7 +141,8 @@ a{
 	width: clamp(1.250em, calc(0.750em + 2.5vw), 3.750em);
 	height: auto;
 	@media (width < 26.563em){
-		width: 1.415em;
+		width: 1.6em;
+		margin-top: 0.01em;
 	}
 }
 
@@ -238,6 +244,10 @@ a{
 	padding: 0.5em;
 	font-size: clamp(0.750em, calc(0.550em + 1vw), 1.750em);
 	transition: all 0.5s ease;
+	@media (width < 26.563em){
+		font-size: 1em;
+	}
+
 }
 .hero_but:hover{
 	cursor: pointer;
@@ -365,6 +375,9 @@ a{
 	font-size: clamp(0.750em, calc(0.167em + 1.215vw), 1.625em);
 	@media (width < 48em){
 		font-size: clamp(0.750em, calc(0.482em + 1.339vw), 1.125em);
+	}
+	@media (width < 26.563em){
+		font-size: 0.9em;
 	}
 }
 

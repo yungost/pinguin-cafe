@@ -8,6 +8,8 @@ Responsive coffee shop landing page built with HTML, CSS and JavaScript.
 * Mobile burger menu
 * Burger menu animation
 * Smooth scrolling
+* Dark mode
+* Theme persistence using localStorage
 * Favicon
 * Flexbox layout
 * CSS transitions
